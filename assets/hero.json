@@ -1,13 +1,13 @@
 {
-  "id": "7IDG",
-  "name": "Host translation inhibitor nsp1",
-  "organism": "Severe acute respiratory syndrome coronavirus 2",
+  "id": "9AQZ",
+  "name": "Bcl-2-like protein 1",
+  "organism": "Homo sapiens",
   "method": "X-ray",
-  "resolution": 1.61,
-  "title": "PanDDA analysis group deposition -- SARS-CoV-2 Nsp1 crystal D07 (dataset 1) from the KIT library screening campaign, data used for ground state calculation",
-  "url": "https://www.rcsb.org/structure/7IDG",
-  "residues": 113,
-  "date": "2026-11-28",
-  "helix": 14,
-  "strand": 40
+  "resolution": 1.961,
+  "title": "Crystal structure of Bcl-xL in complex with a small molecule inhibitor",
+  "url": "https://www.rcsb.org/structure/9AQZ",
+  "residues": 143,
+  "date": "2026-11-29",
+  "helix": 97,
+  "strand": 0
 }

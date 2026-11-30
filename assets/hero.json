@@ -1,13 +1,13 @@
 {
-  "id": "9AQZ",
-  "name": "Bcl-2-like protein 1",
-  "organism": "Homo sapiens",
+  "id": "5HGN",
+  "name": "Capsid protein P24",
+  "organism": "Human immunodeficiency virus 1",
   "method": "X-ray",
-  "resolution": 1.961,
-  "title": "Crystal structure of Bcl-xL in complex with a small molecule inhibitor",
-  "url": "https://www.rcsb.org/structure/9AQZ",
-  "residues": 143,
-  "date": "2026-11-29",
-  "helix": 97,
-  "strand": 0
+  "resolution": 1.9,
+  "title": "Hexameric HIV-1 CA, apo form",
+  "url": "https://www.rcsb.org/structure/5HGN",
+  "residues": 205,
+  "date": "2026-11-30",
+  "helix": 117,
+  "strand": 11
 }

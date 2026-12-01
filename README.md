@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/5HGN"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 5HGN, Capsid protein P24"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/5HGN"><b>5HGN</b> · Capsid protein P24</a> · <i>Human immunodeficiency virus 1</i> · X-ray 1.9 Å</sub></p>
+<a href="https://www.rcsb.org/structure/8BKN"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 8BKN, Myoglobin"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/8BKN"><b>8BKN</b> · Myoglobin</a> · <i>Equus caballus</i> · X-ray 1.3 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

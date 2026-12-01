@@ -1,13 +1,13 @@
 {
-  "id": "5HGN",
-  "name": "Capsid protein P24",
-  "organism": "Human immunodeficiency virus 1",
+  "id": "8BKN",
+  "name": "Myoglobin",
+  "organism": "Equus caballus",
   "method": "X-ray",
-  "resolution": 1.9,
-  "title": "Hexameric HIV-1 CA, apo form",
-  "url": "https://www.rcsb.org/structure/5HGN",
-  "residues": 205,
-  "date": "2026-11-30",
-  "helix": 117,
-  "strand": 11
+  "resolution": 1.29,
+  "title": "Carboxymyoglobin dark state for comparison with 5 mJ/cm2 time series",
+  "url": "https://www.rcsb.org/structure/8BKN",
+  "residues": 152,
+  "date": "2026-12-01",
+  "helix": 109,
+  "strand": 0
 }

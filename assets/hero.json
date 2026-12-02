@@ -1,13 +1,13 @@
 {
-  "id": "8BKN",
-  "name": "Myoglobin",
-  "organism": "Equus caballus",
+  "id": "1LH1",
+  "name": "Leghemoglobin (aceto met)",
+  "organism": "Lupinus luteus",
   "method": "X-ray",
-  "resolution": 1.29,
-  "title": "Carboxymyoglobin dark state for comparison with 5 mJ/cm2 time series",
-  "url": "https://www.rcsb.org/structure/8BKN",
-  "residues": 152,
-  "date": "2026-12-01",
-  "helix": 109,
+  "resolution": 2.0,
+  "title": "X-RAY STRUCTURAL INVESTIGATION OF LEGHEMOGLOBIN. VI. STRUCTURE OF ACETATE-FERRILEGHEMOGLOBIN AT A RESOLUTION OF 2.0 ANGSTROMS (RUSSIAN)",
+  "url": "https://www.rcsb.org/structure/1LH1",
+  "residues": 153,
+  "date": "2026-12-02",
+  "helix": 108,
   "strand": 0
 }

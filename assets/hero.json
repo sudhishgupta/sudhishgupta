@@ -1,13 +1,13 @@
 {
-  "id": "1LH1",
-  "name": "Leghemoglobin (aceto met)",
-  "organism": "Lupinus luteus",
+  "id": "7VGU",
+  "name": "Chloride pumping rhodopsin",
+  "organism": "Nonlabens marinus S1-08",
   "method": "X-ray",
-  "resolution": 2.0,
-  "title": "X-RAY STRUCTURAL INVESTIGATION OF LEGHEMOGLOBIN. VI. STRUCTURE OF ACETATE-FERRILEGHEMOGLOBIN AT A RESOLUTION OF 2.0 ANGSTROMS (RUSSIAN)",
-  "url": "https://www.rcsb.org/structure/1LH1",
-  "residues": 153,
-  "date": "2026-12-02",
-  "helix": 108,
-  "strand": 0
+  "resolution": 2.1,
+  "title": "Time-resolved serial femtosecond crystallography structure of light-driven chloride ion-pumping rhodopsin, NM-R3 : structure obtained 1 msec after photoexcitation with bromide ion",
+  "url": "https://www.rcsb.org/structure/7VGU",
+  "residues": 265,
+  "date": "2026-12-04",
+  "helix": 202,
+  "strand": 4
 }

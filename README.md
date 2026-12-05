@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/7VGU"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 7VGU, Chloride pumping rhodopsin"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/7VGU"><b>7VGU</b> · Chloride pumping rhodopsin</a> · <i>Nonlabens marinus S1-08</i> · X-ray 2.1 Å</sub></p>
+<a href="https://www.rcsb.org/structure/4ZAL"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 4ZAL, UbiX"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/4ZAL"><b>4ZAL</b> · UbiX</a> · <i>Pseudomonas aeruginosa</i> · X-ray 1.6 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

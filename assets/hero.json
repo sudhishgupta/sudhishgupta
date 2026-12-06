@@ -1,13 +1,13 @@
 {
-  "id": "4ZAL",
-  "name": "UbiX",
-  "organism": "Pseudomonas aeruginosa",
+  "id": "1T8A",
+  "name": "Lysozyme",
+  "organism": "Enterobacteria phage T4",
   "method": "X-ray",
-  "resolution": 1.62,
-  "title": "Structure of UbiX E49Q mutant in complex with reduced FMN and dimethylallyl monophosphate",
-  "url": "https://www.rcsb.org/structure/4ZAL",
-  "residues": 207,
-  "date": "2026-12-05",
-  "helix": 83,
-  "strand": 21
+  "resolution": 2.0,
+  "title": "USE OF SEQUENCE DUPLICATION TO ENGINEER A LIGAND-TRIGGERED LONG-DISTANCE MOLECULAR SWITCH IN T4 Lysozyme",
+  "url": "https://www.rcsb.org/structure/1T8A",
+  "residues": 175,
+  "date": "2026-12-06",
+  "helix": 105,
+  "strand": 0
 }

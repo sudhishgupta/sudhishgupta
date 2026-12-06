@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/4ZAL"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 4ZAL, UbiX"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/4ZAL"><b>4ZAL</b> · UbiX</a> · <i>Pseudomonas aeruginosa</i> · X-ray 1.6 Å</sub></p>
+<a href="https://www.rcsb.org/structure/1T8A"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 1T8A, Lysozyme"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/1T8A"><b>1T8A</b> · Lysozyme</a> · <i>Enterobacteria phage T4</i> · X-ray 2.0 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

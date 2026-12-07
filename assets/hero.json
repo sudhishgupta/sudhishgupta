@@ -1,13 +1,13 @@
 {
-  "id": "1T8A",
-  "name": "Lysozyme",
-  "organism": "Enterobacteria phage T4",
+  "id": "3D00",
+  "name": "Tungsten formylmethanofuran dehydrogenase subunit E",
+  "organism": "Syntrophus aciditrophicus",
   "method": "X-ray",
-  "resolution": 2.0,
-  "title": "USE OF SEQUENCE DUPLICATION TO ENGINEER A LIGAND-TRIGGERED LONG-DISTANCE MOLECULAR SWITCH IN T4 Lysozyme",
-  "url": "https://www.rcsb.org/structure/1T8A",
-  "residues": 175,
-  "date": "2026-12-06",
-  "helix": 105,
-  "strand": 0
+  "resolution": 1.9,
+  "title": "Crystal structure of a tungsten formylmethanofuran dehydrogenase subunit e (fmde)-like protein (syn_00638) from syntrophus aciditrophicus at 1.90 A resolution",
+  "url": "https://www.rcsb.org/structure/3D00",
+  "residues": 180,
+  "date": "2026-12-07",
+  "helix": 50,
+  "strand": 37
 }

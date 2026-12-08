@@ -1,13 +1,13 @@
 {
-  "id": "3D00",
-  "name": "Tungsten formylmethanofuran dehydrogenase subunit E",
-  "organism": "Syntrophus aciditrophicus",
+  "id": "6H17",
+  "name": "Mutual gliding-motility protein MglA",
+  "organism": "Myxococcus xanthus DK 1622",
   "method": "X-ray",
-  "resolution": 1.9,
-  "title": "Crystal structure of a tungsten formylmethanofuran dehydrogenase subunit e (fmde)-like protein (syn_00638) from syntrophus aciditrophicus at 1.90 A resolution",
-  "url": "https://www.rcsb.org/structure/3D00",
-  "residues": 180,
-  "date": "2026-12-07",
-  "helix": 50,
-  "strand": 37
+  "resolution": 1.275,
+  "title": "Myxococcus xanthus MglA bound to GTPgammaS",
+  "url": "https://www.rcsb.org/structure/6H17",
+  "residues": 193,
+  "date": "2026-12-08",
+  "helix": 63,
+  "strand": 48
 }

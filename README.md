@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/6H17"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 6H17, Mutual gliding-motility protein MglA"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/6H17"><b>6H17</b> · Mutual gliding-motility protein MglA</a> · <i>Myxococcus xanthus DK 1622</i> · X-ray 1.3 Å</sub></p>
+<a href="https://www.rcsb.org/structure/3QCD"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 3QCD, Receptor-type tyrosine-protein phosphatase gamma"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/3QCD"><b>3QCD</b> · Receptor-type tyrosine-protein phosphatase gamma</a> · <i>Homo sapiens</i> · X-ray 1.8 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

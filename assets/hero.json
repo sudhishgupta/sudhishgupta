@@ -1,13 +1,13 @@
 {
-  "id": "6H17",
-  "name": "Mutual gliding-motility protein MglA",
-  "organism": "Myxococcus xanthus DK 1622",
+  "id": "3QCD",
+  "name": "Receptor-type tyrosine-protein phosphatase gamma",
+  "organism": "Homo sapiens",
   "method": "X-ray",
-  "resolution": 1.275,
-  "title": "Myxococcus xanthus MglA bound to GTPgammaS",
-  "url": "https://www.rcsb.org/structure/6H17",
-  "residues": 193,
-  "date": "2026-12-08",
-  "helix": 63,
-  "strand": 48
+  "resolution": 1.8,
+  "title": "Human receptor protein tyrosine phosphatase gamma, domain 1, in complex with vanadate, trigonal crystal form",
+  "url": "https://www.rcsb.org/structure/3QCD",
+  "residues": 283,
+  "date": "2026-12-09",
+  "helix": 88,
+  "strand": 53
 }

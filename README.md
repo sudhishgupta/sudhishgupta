@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/3QCD"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 3QCD, Receptor-type tyrosine-protein phosphatase gamma"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/3QCD"><b>3QCD</b> · Receptor-type tyrosine-protein phosphatase gamma</a> · <i>Homo sapiens</i> · X-ray 1.8 Å</sub></p>
+<a href="https://www.rcsb.org/structure/6RGT"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 6RGT, Uricase"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/6RGT"><b>6RGT</b> · Uricase</a> · <i>Aspergillus flavus</i> · X-ray 1.6 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

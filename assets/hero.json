@@ -1,13 +1,13 @@
 {
-  "id": "6RGT",
-  "name": "Uricase",
-  "organism": "Aspergillus flavus",
+  "id": "4ISA",
+  "name": "UDP-3-O-[3-hydroxymyristoyl] N-acetylglucosamine deacetylase",
+  "organism": "Escherichia coli",
   "method": "X-ray",
-  "resolution": 1.6,
-  "title": "Crystal structure of the cofactor-free Aspergillus flavus urate oxidase T57A variant anaerobically complexed with 9-methyl uric acid",
-  "url": "https://www.rcsb.org/structure/6RGT",
-  "residues": 301,
-  "date": "2026-12-10",
-  "helix": 71,
-  "strand": 103
+  "resolution": 1.8,
+  "title": "Crystal Structure of the Escherichia coli LpxC/BB-78485 complex",
+  "url": "https://www.rcsb.org/structure/4ISA",
+  "residues": 300,
+  "date": "2026-12-11",
+  "helix": 63,
+  "strand": 80
 }

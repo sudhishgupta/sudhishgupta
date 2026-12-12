@@ -1,13 +1,13 @@
 {
-  "id": "4ISA",
-  "name": "UDP-3-O-[3-hydroxymyristoyl] N-acetylglucosamine deacetylase",
-  "organism": "Escherichia coli",
+  "id": "5LJP",
+  "name": "Flavodoxin",
+  "organism": "Nostoc sp. (strain ATCC 29151 / PCC 7119)",
   "method": "X-ray",
-  "resolution": 1.8,
-  "title": "Crystal Structure of the Escherichia coli LpxC/BB-78485 complex",
-  "url": "https://www.rcsb.org/structure/4ISA",
-  "residues": 300,
-  "date": "2026-12-11",
-  "helix": 63,
-  "strand": 80
+  "resolution": 1.1,
+  "title": "E20K/I59A/E72K/I92A/D126K/A142V FLAVODOXIN FROM ANABAENA",
+  "url": "https://www.rcsb.org/structure/5LJP",
+  "residues": 168,
+  "date": "2026-12-12",
+  "helix": 54,
+  "strand": 32
 }

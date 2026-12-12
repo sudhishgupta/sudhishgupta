@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/4ISA"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 4ISA, UDP-3-O-[3-hydroxymyristoyl] N-acetylglucosamine deacetylase"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/4ISA"><b>4ISA</b> · UDP-3-O-[3-hydroxymyristoyl] N-acetylglucosamine deacetylase</a> · <i>Escherichia coli</i> · X-ray 1.8 Å</sub></p>
+<a href="https://www.rcsb.org/structure/5LJP"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 5LJP, Flavodoxin"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/5LJP"><b>5LJP</b> · Flavodoxin</a> · <i>Nostoc sp. (strain ATCC 29151 / PCC 7119)</i> · X-ray 1.1 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

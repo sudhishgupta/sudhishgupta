@@ -1,13 +1,13 @@
 {
-  "id": "5LJP",
-  "name": "Flavodoxin",
-  "organism": "Nostoc sp. (strain ATCC 29151 / PCC 7119)",
+  "id": "1CPG",
+  "name": "Cytochrome c peroxidase",
+  "organism": "Saccharomyces cerevisiae",
   "method": "X-ray",
-  "resolution": 1.1,
-  "title": "E20K/I59A/E72K/I92A/D126K/A142V FLAVODOXIN FROM ANABAENA",
-  "url": "https://www.rcsb.org/structure/5LJP",
-  "residues": 168,
-  "date": "2026-12-12",
-  "helix": 54,
-  "strand": 32
+  "resolution": 2.2,
+  "title": "A CATION BINDING MOTIF STABILIZES THE COMPOUND I RADICAL OF CYTOCHROME C PEROXIDASE",
+  "url": "https://www.rcsb.org/structure/1CPG",
+  "residues": 291,
+  "date": "2026-12-13",
+  "helix": 113,
+  "strand": 34
 }

@@ -1,13 +1,13 @@
 {
-  "id": "1CPG",
-  "name": "Cytochrome c peroxidase",
-  "organism": "Saccharomyces cerevisiae",
+  "id": "2CNE",
+  "name": "Tyrosine-protein phosphatase non-receptor type 1",
+  "organism": "HOMO SAPIENS",
   "method": "X-ray",
-  "resolution": 2.2,
-  "title": "A CATION BINDING MOTIF STABILIZES THE COMPOUND I RADICAL OF CYTOCHROME C PEROXIDASE",
-  "url": "https://www.rcsb.org/structure/1CPG",
-  "residues": 291,
-  "date": "2026-12-13",
-  "helix": 113,
-  "strand": 34
+  "resolution": 1.8,
+  "title": "Structural Insights into the Design of Nonpeptidic Isothiazolidinone- Containing Inhibitors of Protein Tyrosine Phosphatase 1B",
+  "url": "https://www.rcsb.org/structure/2CNE",
+  "residues": 286,
+  "date": "2026-12-14",
+  "helix": 96,
+  "strand": 50
 }

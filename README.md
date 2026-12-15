@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/2CNE"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 2CNE, Tyrosine-protein phosphatase non-receptor type 1"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/2CNE"><b>2CNE</b> · Tyrosine-protein phosphatase non-receptor type 1</a> · <i>HOMO SAPIENS</i> · X-ray 1.8 Å</sub></p>
+<a href="https://www.rcsb.org/structure/7ABX"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 7ABX, Triosephosphate isomerase"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/7ABX"><b>7ABX</b> · Triosephosphate isomerase</a> · <i>Leishmania mexicana</i> · X-ray 1.2 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/7ABX"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 7ABX, Triosephosphate isomerase"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/7ABX"><b>7ABX</b> · Triosephosphate isomerase</a> · <i>Leishmania mexicana</i> · X-ray 1.2 Å</sub></p>
+<a href="https://www.rcsb.org/structure/9RAT"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 9RAT, Ribonuclease a"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/9RAT"><b>9RAT</b> · Ribonuclease a</a> · <i>Bos taurus</i> · X-ray 1.5 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

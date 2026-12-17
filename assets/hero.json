@@ -1,13 +1,13 @@
 {
-  "id": "9RAT",
-  "name": "Ribonuclease a",
-  "organism": "Bos taurus",
+  "id": "8SFB",
+  "name": "Aryldialkylphosphatase",
+  "organism": "Saccharolobus solfataricus (strain ATCC 35092 / DSM 1617 / JCM 11322 / P2)",
   "method": "X-ray",
-  "resolution": 1.5,
-  "title": "EFFECTS OF TEMPERATURE ON PROTEIN STRUCTURE AND DYNAMICS: X-RAY CRYSTALLOGRAPHIC STUDIES OF THE PROTEIN RIBONUCLEASE-A AT NINE DIFFERENT TEMPERATURES FROM 98 TO 320 K",
-  "url": "https://www.rcsb.org/structure/9RAT",
-  "residues": 124,
-  "date": "2026-12-16",
-  "helix": 24,
-  "strand": 34
+  "resolution": 1.4,
+  "title": "Crystal structure of the engineered SsoPox variant IVA4",
+  "url": "https://www.rcsb.org/structure/8SFB",
+  "residues": 313,
+  "date": "2026-12-17",
+  "helix": 121,
+  "strand": 32
 }

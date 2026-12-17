@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/9RAT"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 9RAT, Ribonuclease a"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/9RAT"><b>9RAT</b> · Ribonuclease a</a> · <i>Bos taurus</i> · X-ray 1.5 Å</sub></p>
+<a href="https://www.rcsb.org/structure/8SFB"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 8SFB, Aryldialkylphosphatase"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/8SFB"><b>8SFB</b> · Aryldialkylphosphatase</a> · <i>Saccharolobus solfataricus (strain ATCC 35092 / DSM 1617 / JCM 11322 / P2)</i> · X-ray 1.4 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

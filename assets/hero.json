@@ -1,13 +1,13 @@
 {
-  "id": "8SFB",
-  "name": "Aryldialkylphosphatase",
-  "organism": "Saccharolobus solfataricus (strain ATCC 35092 / DSM 1617 / JCM 11322 / P2)",
+  "id": "4LX8",
+  "name": "Chemotaxis protein CheY",
+  "organism": "Vibrio cholerae",
   "method": "X-ray",
-  "resolution": 1.4,
-  "title": "Crystal structure of the engineered SsoPox variant IVA4",
-  "url": "https://www.rcsb.org/structure/8SFB",
-  "residues": 313,
-  "date": "2026-12-17",
-  "helix": 121,
-  "strand": 32
+  "resolution": 2.2,
+  "title": "Crystal structure (2.2A) of Mg2+ bound CheY3 of Vibrio cholerae",
+  "url": "https://www.rcsb.org/structure/4LX8",
+  "residues": 124,
+  "date": "2026-12-18",
+  "helix": 56,
+  "strand": 17
 }

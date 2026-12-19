@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/4LX8"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 4LX8, Chemotaxis protein CheY"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/4LX8"><b>4LX8</b> · Chemotaxis protein CheY</a> · <i>Vibrio cholerae</i> · X-ray 2.2 Å</sub></p>
+<a href="https://www.rcsb.org/structure/1H5F"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 1H5F, Peroxidase C1A"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/1H5F"><b>1H5F</b> · Peroxidase C1A</a> · <i>ARMORACIA RUSTICANA</i> · X-ray 1.6 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

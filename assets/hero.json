@@ -1,13 +1,13 @@
 {
-  "id": "4LX8",
-  "name": "Chemotaxis protein CheY",
-  "organism": "Vibrio cholerae",
+  "id": "1H5F",
+  "name": "Peroxidase C1A",
+  "organism": "ARMORACIA RUSTICANA",
   "method": "X-ray",
-  "resolution": 2.2,
-  "title": "Crystal structure (2.2A) of Mg2+ bound CheY3 of Vibrio cholerae",
-  "url": "https://www.rcsb.org/structure/4LX8",
-  "residues": 124,
-  "date": "2026-12-18",
-  "helix": 56,
+  "resolution": 1.6,
+  "title": "X-ray induced reduction of horseradish peroxidase C1A Compound III (22-33% dose)",
+  "url": "https://www.rcsb.org/structure/1H5F",
+  "residues": 306,
+  "date": "2026-12-19",
+  "helix": 141,
   "strand": 17
 }

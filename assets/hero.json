@@ -1,13 +1,13 @@
 {
-  "id": "1H5F",
-  "name": "Peroxidase C1A",
-  "organism": "ARMORACIA RUSTICANA",
+  "id": "4JIA",
+  "name": "Tyrosine-protein kinase JAK2",
+  "organism": "Homo sapiens",
   "method": "X-ray",
-  "resolution": 1.6,
-  "title": "X-ray induced reduction of horseradish peroxidase C1A Compound III (22-33% dose)",
-  "url": "https://www.rcsb.org/structure/1H5F",
-  "residues": 306,
-  "date": "2026-12-19",
-  "helix": 141,
-  "strand": 17
+  "resolution": 1.85,
+  "title": "JAK2 kinase (JH1 domain) in complex with compound 9",
+  "url": "https://www.rcsb.org/structure/4JIA",
+  "residues": 298,
+  "date": "2026-12-20",
+  "helix": 107,
+  "strand": 44
 }

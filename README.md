@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/1H5F"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 1H5F, Peroxidase C1A"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/1H5F"><b>1H5F</b> · Peroxidase C1A</a> · <i>ARMORACIA RUSTICANA</i> · X-ray 1.6 Å</sub></p>
+<a href="https://www.rcsb.org/structure/4JIA"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 4JIA, Tyrosine-protein kinase JAK2"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/4JIA"><b>4JIA</b> · Tyrosine-protein kinase JAK2</a> · <i>Homo sapiens</i> · X-ray 1.9 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

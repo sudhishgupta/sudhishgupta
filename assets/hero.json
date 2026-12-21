@@ -1,13 +1,13 @@
 {
-  "id": "4JIA",
-  "name": "Tyrosine-protein kinase JAK2",
+  "id": "5TO8",
+  "name": "Protein-tyrosine kinase 2-beta",
   "organism": "Homo sapiens",
   "method": "X-ray",
-  "resolution": 1.85,
-  "title": "JAK2 kinase (JH1 domain) in complex with compound 9",
-  "url": "https://www.rcsb.org/structure/4JIA",
-  "residues": 298,
-  "date": "2026-12-20",
-  "helix": 107,
-  "strand": 44
+  "resolution": 1.9849,
+  "title": "Selectivity switch between FAK and Pyk2: Macrocyclization of FAK inhibitors improves Pyk2 potency",
+  "url": "https://www.rcsb.org/structure/5TO8",
+  "residues": 250,
+  "date": "2026-12-21",
+  "helix": 94,
+  "strand": 26
 }

@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/9HD1"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 9HD1, Telomeric repeat-binding factor 1"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/9HD1"><b>9HD1</b> · Telomeric repeat-binding factor 1</a> · <i>Homo sapiens</i> · X-ray 1.7 Å</sub></p>
+<a href="https://www.rcsb.org/structure/5HIH"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 5HIH, ORF1a"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/5HIH"><b>5HIH</b> · ORF1a</a> · <i>Middle East respiratory syndrome coronavirus</i> · X-ray 1.7 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

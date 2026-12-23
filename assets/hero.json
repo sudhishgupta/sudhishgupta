@@ -1,13 +1,13 @@
 {
-  "id": "9HD1",
-  "name": "Telomeric repeat-binding factor 1",
-  "organism": "Homo sapiens",
+  "id": "5HIH",
+  "name": "ORF1a",
+  "organism": "Middle East respiratory syndrome coronavirus",
   "method": "X-ray",
-  "resolution": 1.73,
-  "title": "Crystal structure of human TRF1 TRFH domain in complex with compound 59",
-  "url": "https://www.rcsb.org/structure/9HD1",
-  "residues": 204,
-  "date": "2026-12-22",
-  "helix": 162,
-  "strand": 0
+  "resolution": 1.66,
+  "title": "Crystal structure of the macro domain in Middle-East Respiratory Syndrome Coronavirus",
+  "url": "https://www.rcsb.org/structure/5HIH",
+  "residues": 167,
+  "date": "2026-12-23",
+  "helix": 55,
+  "strand": 26
 }

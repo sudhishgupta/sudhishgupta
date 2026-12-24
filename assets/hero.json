@@ -1,13 +1,13 @@
 {
-  "id": "5HIH",
-  "name": "ORF1a",
-  "organism": "Middle East respiratory syndrome coronavirus",
+  "id": "5A68",
+  "name": "Triphosphate tunel metalloenzyme 3",
+  "organism": "ARABIDOPSIS THALIANA",
   "method": "X-ray",
-  "resolution": 1.66,
-  "title": "Crystal structure of the macro domain in Middle-East Respiratory Syndrome Coronavirus",
-  "url": "https://www.rcsb.org/structure/5HIH",
-  "residues": 167,
-  "date": "2026-12-23",
-  "helix": 55,
-  "strand": 26
+  "resolution": 1.67,
+  "title": "Crystal structure of the AtTTM3 product complex with two orthophosphates and manganese ions (form B)",
+  "url": "https://www.rcsb.org/structure/5A68",
+  "residues": 203,
+  "date": "2026-12-24",
+  "helix": 52,
+  "strand": 68
 }

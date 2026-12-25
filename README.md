@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/5A68"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 5A68, Triphosphate tunel metalloenzyme 3"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/5A68"><b>5A68</b> · Triphosphate tunel metalloenzyme 3</a> · <i>ARABIDOPSIS THALIANA</i> · X-ray 1.7 Å</sub></p>
+<a href="https://www.rcsb.org/structure/27GY"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 27GY, Hemolymph juvenile hormone binding protein"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/27GY"><b>27GY</b> · Hemolymph juvenile hormone binding protein</a> · <i>Bombyx mori</i> · X-ray 1.9 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

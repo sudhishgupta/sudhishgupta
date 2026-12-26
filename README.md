@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/27GY"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 27GY, Hemolymph juvenile hormone binding protein"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/27GY"><b>27GY</b> · Hemolymph juvenile hormone binding protein</a> · <i>Bombyx mori</i> · X-ray 1.9 Å</sub></p>
+<a href="https://www.rcsb.org/structure/7XA0"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 7XA0, Ferritin"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/7XA0"><b>7XA0</b> · Ferritin</a> · <i>Thermotoga maritima</i> · X-ray 2.0 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

@@ -1,13 +1,13 @@
 {
-  "id": "27GY",
-  "name": "Hemolymph juvenile hormone binding protein",
-  "organism": "Bombyx mori",
+  "id": "7XA0",
+  "name": "Ferritin",
+  "organism": "Thermotoga maritima",
   "method": "X-ray",
-  "resolution": 1.851,
-  "title": "Juvenile hormone binding protein complexed with 2-Methyl-1-(4-propyloxybenzyl)-benzimidazole",
-  "url": "https://www.rcsb.org/structure/27GY",
-  "residues": 223,
-  "date": "2026-12-25",
-  "helix": 55,
-  "strand": 72
+  "resolution": 2.03,
+  "title": "Thermotoga maritima ferritin variant-Tm-E(S111F)",
+  "url": "https://www.rcsb.org/structure/7XA0",
+  "residues": 143,
+  "date": "2026-12-26",
+  "helix": 118,
+  "strand": 5
 }

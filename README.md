@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/7XA0"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 7XA0, Ferritin"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/7XA0"><b>7XA0</b> · Ferritin</a> · <i>Thermotoga maritima</i> · X-ray 2.0 Å</sub></p>
+<a href="https://www.rcsb.org/structure/1UJB"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 1UJB, Phosphohistidine phosphatase sixA"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/1UJB"><b>1UJB</b> · Phosphohistidine phosphatase sixA</a> · <i>Escherichia coli</i> · X-ray 2.1 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

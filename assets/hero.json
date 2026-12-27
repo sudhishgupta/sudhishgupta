@@ -1,13 +1,13 @@
 {
-  "id": "7XA0",
-  "name": "Ferritin",
-  "organism": "Thermotoga maritima",
+  "id": "1UJB",
+  "name": "Phosphohistidine phosphatase sixA",
+  "organism": "Escherichia coli",
   "method": "X-ray",
-  "resolution": 2.03,
-  "title": "Thermotoga maritima ferritin variant-Tm-E(S111F)",
-  "url": "https://www.rcsb.org/structure/7XA0",
-  "residues": 143,
-  "date": "2026-12-26",
-  "helix": 118,
-  "strand": 5
+  "resolution": 2.06,
+  "title": "Structure of the protein histidine phosphatase SixA",
+  "url": "https://www.rcsb.org/structure/1UJB",
+  "residues": 156,
+  "date": "2026-12-27",
+  "helix": 53,
+  "strand": 30
 }

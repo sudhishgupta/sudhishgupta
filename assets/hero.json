@@ -1,13 +1,13 @@
 {
-  "id": "1UJB",
-  "name": "Phosphohistidine phosphatase sixA",
-  "organism": "Escherichia coli",
+  "id": "8KE3",
+  "name": "Pyrrolysine--tRNA ligase",
+  "organism": "Methanosarcina mazei",
   "method": "X-ray",
-  "resolution": 2.06,
-  "title": "Structure of the protein histidine phosphatase SixA",
-  "url": "https://www.rcsb.org/structure/1UJB",
-  "residues": 156,
-  "date": "2026-12-27",
-  "helix": 53,
-  "strand": 30
+  "resolution": 1.89980982122,
+  "title": "PylRS C-terminus domain mutant bound with D-3-trifluoromethylphenylalanine and AMPNP",
+  "url": "https://www.rcsb.org/structure/8KE3",
+  "residues": 259,
+  "date": "2026-12-28",
+  "helix": 90,
+  "strand": 33
 }

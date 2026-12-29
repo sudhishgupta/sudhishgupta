@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/8KE3"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 8KE3, Pyrrolysine--tRNA ligase"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/8KE3"><b>8KE3</b> · Pyrrolysine--tRNA ligase</a> · <i>Methanosarcina mazei</i> · X-ray 1.9 Å</sub></p>
+<a href="https://www.rcsb.org/structure/3DQ1"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 3DQ1, Green fluorescent protein"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/3DQ1"><b>3DQ1</b> · Green fluorescent protein</a> · <i>Aequorea victoria</i> · X-ray 1.7 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

@@ -1,13 +1,13 @@
 {
-  "id": "8KE3",
-  "name": "Pyrrolysine--tRNA ligase",
-  "organism": "Methanosarcina mazei",
+  "id": "3DQ1",
+  "name": "Green fluorescent protein",
+  "organism": "Aequorea victoria",
   "method": "X-ray",
-  "resolution": 1.89980982122,
-  "title": "PylRS C-terminus domain mutant bound with D-3-trifluoromethylphenylalanine and AMPNP",
-  "url": "https://www.rcsb.org/structure/8KE3",
-  "residues": 259,
-  "date": "2026-12-28",
-  "helix": 90,
-  "strand": 33
+  "resolution": 1.7,
+  "title": "Structure of the Yellow Fluorescent Protein Citrine Frozen at 4000 Atmospheres Number 2: Structure 24 in a Series of 26 High Pressure Structures",
+  "url": "https://www.rcsb.org/structure/3DQ1",
+  "residues": 230,
+  "date": "2026-12-29",
+  "helix": 9,
+  "strand": 101
 }

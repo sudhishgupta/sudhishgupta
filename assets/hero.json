@@ -1,13 +1,13 @@
 {
-  "id": "3DQ1",
-  "name": "Green fluorescent protein",
-  "organism": "Aequorea victoria",
+  "id": "6S57",
+  "name": "ATPase family AAA domain-containing protein 2",
+  "organism": "Homo sapiens",
   "method": "X-ray",
-  "resolution": 1.7,
-  "title": "Structure of the Yellow Fluorescent Protein Citrine Frozen at 4000 Atmospheres Number 2: Structure 24 in a Series of 26 High Pressure Structures",
-  "url": "https://www.rcsb.org/structure/3DQ1",
-  "residues": 230,
-  "date": "2026-12-29",
-  "helix": 9,
-  "strand": 101
+  "resolution": 1.82,
+  "title": "Crystal structure of human ATAD2 bromodomain in complex withN-(3-(azepan-1-ylsulfonyl)-4-methylphenyl)-2-(4,4-dimethyl-2,5-dioxoimidazolidin-1-yl)acetamide",
+  "url": "https://www.rcsb.org/structure/6S57",
+  "residues": 130,
+  "date": "2026-12-30",
+  "helix": 87,
+  "strand": 0
 }

@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/3DQ1"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 3DQ1, Green fluorescent protein"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/3DQ1"><b>3DQ1</b> · Green fluorescent protein</a> · <i>Aequorea victoria</i> · X-ray 1.7 Å</sub></p>
+<a href="https://www.rcsb.org/structure/6S57"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 6S57, ATPase family AAA domain-containing protein 2"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/6S57"><b>6S57</b> · ATPase family AAA domain-containing protein 2</a> · <i>Homo sapiens</i> · X-ray 1.8 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`

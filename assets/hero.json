@@ -1,13 +1,13 @@
 {
-  "id": "4WDA",
-  "name": "2',3'-cyclic-nucleotide 3'-phosphodiesterase",
-  "organism": "Mus musculus",
+  "id": "4GGL",
+  "name": "DNA gyrase subunit B",
+  "organism": "Enterococcus faecalis",
   "method": "X-ray",
-  "resolution": 1.85,
-  "title": "Catalytic domain of mouse 2',3'-cyclic nucleotide 3'- phosphodiesterase, with mutation P296G, complexed with 2'-AMP",
-  "url": "https://www.rcsb.org/structure/4WDA",
-  "residues": 211,
-  "date": "2026-12-31",
-  "helix": 61,
-  "strand": 48
+  "resolution": 1.69,
+  "title": "Pyrrolopyrimidine inhibitors of dna gyrase b and topoisomerase iv, part i: structure guided discovery and optimization of dual targeting agents with potent, broad-spectrum enzymatic activity",
+  "url": "https://www.rcsb.org/structure/4GGL",
+  "residues": 193,
+  "date": "2027-01-01",
+  "helix": 48,
+  "strand": 47
 }

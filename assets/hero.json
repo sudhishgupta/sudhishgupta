@@ -1,13 +1,13 @@
 {
-  "id": "4GGL",
-  "name": "DNA gyrase subunit B",
-  "organism": "Enterococcus faecalis",
+  "id": "7DVN",
+  "name": "MarR family transcriptional regulator",
+  "organism": "Paenisporosarcina sp. TG-14",
   "method": "X-ray",
-  "resolution": 1.69,
-  "title": "Pyrrolopyrimidine inhibitors of dna gyrase b and topoisomerase iv, part i: structure guided discovery and optimization of dual targeting agents with potent, broad-spectrum enzymatic activity",
-  "url": "https://www.rcsb.org/structure/4GGL",
-  "residues": 193,
-  "date": "2027-01-01",
-  "helix": 48,
-  "strand": 47
+  "resolution": 1.6,
+  "title": "Crystal structure of a MarR family protein in complex with a lipid-like effector molecule from the psychrophilic bacterium Paenisporosarcina sp. TG-14",
+  "url": "https://www.rcsb.org/structure/7DVN",
+  "residues": 135,
+  "date": "2027-01-02",
+  "helix": 98,
+  "strand": 0
 }

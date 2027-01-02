@@ -1,6 +1,6 @@
 <!-- FOLD:START -->
-<a href="https://www.rcsb.org/structure/4GGL"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 4GGL, DNA gyrase subunit B"></a>
-<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/4GGL"><b>4GGL</b> · DNA gyrase subunit B</a> · <i>Enterococcus faecalis</i> · X-ray 1.7 Å</sub></p>
+<a href="https://www.rcsb.org/structure/7DVN"><img src="assets/hero.svg" width="100%" alt="DNA helix translating into today&#x27;s protein: PDB 7DVN, MarR family transcriptional regulator"></a>
+<p align="center"><sub>fold of the day · <a href="https://www.rcsb.org/structure/7DVN"><b>7DVN</b> · MarR family transcriptional regulator</a> · <i>Paenisporosarcina sp. TG-14</i> · X-ray 1.6 Å</sub></p>
 <!-- FOLD:END -->
 
 ### `$ whoami`
